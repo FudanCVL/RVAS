@@ -8,7 +8,7 @@
 
 **ICML 2026**
 
-[Paper](https://proceedings.mlr.press/v306/hu26q.html) · <a href="">Project Page</a> · [Dataset](#dataset-preparation) · [Model](#pretrained-model)
+[Paper](https://proceedings.mlr.press/v306/hu26q.html) · <a href="">Project Page</a> · [Dataset](https://huggingface.co/datasets/FudanCVL/RVAS) · [Model](https://huggingface.co/FudanCVL/LESA)
 
 <sup>†</sup> Corresponding author
 
