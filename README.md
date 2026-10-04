@@ -8,7 +8,7 @@
 
 **ICML 2026**
 
-[Paper](https://openreview.net/forum?id=95wIQ6actx) · <a href="">Project Page</a> · [Dataset](#dataset-preparation) · [Model](#pretrained-model) · [Installation](#installation) · [Training](#training) · [Citation](#citation)
+[Paper](https://proceedings.mlr.press/v306/hu26q.html) · <a href="">Project Page</a> · [Dataset](#dataset-preparation) · [Model](#pretrained-model)
 
 <sup>†</sup> Corresponding author
 
