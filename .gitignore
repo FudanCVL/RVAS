@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+/weights
+data/
+outputs/
+pretrained/
+work_dirs/
+*.safetensors
+*.pt
+*.pth
+.DS_Store
+.ruff_cache/
